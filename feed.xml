@@ -5,7 +5,7 @@
     <link>https://Hsintao.github.io/cardiac-ep-daily</link>
     <description>每天自动聚合心脏电生理（EP）领域最新文献，附 AI 中文解读。</description>
     <language>zh-cn</language>
-    <lastBuildDate>Mon, 28 Dec 2026 09:58:39 +0800</lastBuildDate>
+    <lastBuildDate>Tue, 29 Dec 2026 12:08:47 +0800</lastBuildDate>
     <atom:link href="https://Hsintao.github.io/cardiac-ep-daily/feed.xml" rel="self" type="application/rss+xml" />
     <image>
       <url>https://Hsintao.github.io/cardiac-ep-daily/assets/feed-icon.png</url>
@@ -14,6 +14,13 @@
       <width>144</width>
       <height>123</height>
     </image>
+    <item>
+      <title>2026-12-29 心脏电生理日报（3 篇）</title>
+      <link>https://Hsintao.github.io/cardiac-ep-daily/#2026-12-29</link>
+      <guid isPermaLink="false">cardiac-ep-daily-2026-12-29</guid>
+      <pubDate>Tue, 29 Dec 2026 06:00:00 +0800</pubDate>
+      <description>&lt;p&gt;共 3 篇。&lt;a href="https://Hsintao.github.io/cardiac-ep-daily/#2026-12-29"&gt;在日报页面阅读完整解读 →&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;器械治疗（1）&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43246006/"&gt;Bi-bundle Branch Pacing in Cardiac Resynchronization Defibrillator Therapy.&lt;/a&gt;&lt;br&gt;&lt;span&gt;CJC Open · 2026-12-28&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;&lt;h3&gt;其他（2）&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43244391/"&gt;Procedural safety of transvenous extraction of ePTFE-coated leads: a multicentre Italian registry.&lt;/a&gt;&lt;br&gt;&lt;span&gt;Europace · 2026-12-28&lt;/span&gt;&lt;/li&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43244231/"&gt;Carotid sinus massage after detecting orthostatic hypotension: explanatory findings and indications for further monitoring.&lt;/a&gt;&lt;br&gt;&lt;span&gt;Europace · 2026-12-28&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;</description>
+    </item>
     <item>
       <title>2026-12-28 心脏电生理日报（1 篇）</title>
       <link>https://Hsintao.github.io/cardiac-ep-daily/#2026-12-28</link>
@@ -216,13 +223,6 @@
       <guid isPermaLink="false">cardiac-ep-daily-2026-11-30</guid>
       <pubDate>Mon, 30 Nov 2026 06:00:00 +0800</pubDate>
       <description>&lt;p&gt;共 1 篇。&lt;a href="https://Hsintao.github.io/cardiac-ep-daily/#2026-11-30"&gt;在日报页面阅读完整解读 →&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;房颤与消融（1）&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://pubmed.ncbi.nlm.nih.gov/43106361/"&gt;Smartphone-based phonocardiography: unlocking community potential for atrial fibrillation screening.&lt;/a&gt;&lt;br&gt;&lt;span&gt;MedScience · 2026-11-28&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;</description>
-    </item>
-    <item>
-      <title>2026-11-29 心脏电生理日报（1 篇）</title>
-      <link>https://Hsintao.github.io/cardiac-ep-daily/#2026-11-29</link>
-      <guid isPermaLink="false">cardiac-ep-daily-2026-11-29</guid>
-      <pubDate>Sun, 29 Nov 2026 06:00:00 +0800</pubDate>
-      <description>&lt;p&gt;共 1 篇。&lt;a href="https://Hsintao.github.io/cardiac-ep-daily/#2026-11-29"&gt;在日报页面阅读完整解读 →&lt;/a&gt;&lt;/p&gt;&lt;h3&gt;其他（1）&lt;/h3&gt;&lt;ul&gt;&lt;li&gt;&lt;a href="https://doi.org/10.1016/j.cryobiol.2026.105889"&gt;CRYOELECTROLYSIS FOR CARDIAC ARRHYTHMIA: FIRST IN-VIVO STUDY IN THE PIG HEART&lt;/a&gt;&lt;br&gt;&lt;span&gt;Cryobiology · 2026-11-28&lt;/span&gt;&lt;/li&gt;&lt;/ul&gt;</description>
     </item>
   </channel>
 </rss>
